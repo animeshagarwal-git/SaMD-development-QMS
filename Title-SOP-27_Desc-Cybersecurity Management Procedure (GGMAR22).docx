@@ -1,0 +1,50 @@
+# Title: SOP-27 Desc: Cybersecurity Management Procedure (GGMAR22)
+
+## 1. PURPOSE
+The purpose of this procedure is to define the cybersecurity management process used by Company to ensure the security, safety, and effectiveness of its medical devices and the protection of patient data throughout the product lifecycle, in compliance with Section 524B of the FD&C Act.
+
+## 2. SCOPE
+This procedure applies to all medical devices developed, manufactured, and sold by Company that include software (including SaMD) or have connectivity capabilities.
+
+## 3. RESPONSIBILITIES
+### Project Team
+- Identifying cybersecurity assets, threats, and vulnerabilities.
+- Implementing cybersecurity controls in the design.
+### Project Manager
+- Ensuring cybersecurity activities are integrated into the Project Plan.
+- Maintaining the Cybersecurity Bill of Materials (CBOM/SBOM).
+### RA/QA
+- Reviewing cybersecurity documentation for regulatory compliance.
+- Monitoring post-market security vulnerabilities.
+### Executive Management
+- Approving the final Cybersecurity Risk Assessment and Residual Risk.
+
+## 4. RECORDS
+- Cybersecurity Management Plan
+- Threat Model and Risk Assessment
+- Software Bill of Materials (SBOM)
+- Vulnerability Disclosure Policy (VDP)
+- Records of Security Testing (Penetration testing, static/dynamic analysis)
+
+## 5. PROCEDURE
+
+### 5.1 Cybersecurity by Design
+Cybersecurity shall be considered from the beginning of the design process. Design inputs shall include cybersecurity requirements based on the device’s intended use and environment.
+
+### 5.2 Cybersecurity Risk Management (Threat Modeling)
+- A threat model shall be developed to identify potential security threats and attack vectors.
+- Cybersecurity risks shall be evaluated based on the potential impact on device safety and data integrity.
+- Risk controls shall be implemented focusing on "Security by Design" principles (e.g., encryption, authentication, secure communication protocols).
+- Verification and validation activities shall include specific security testing (e.g., fuzz testing, vulnerability scanning).
+
+### 5.3 Software Bill of Materials (SBOM)
+- Company shall maintain an SBOM for each device, identifying all software components, including OTS, SOUP, and open-source libraries.
+- The SBOM shall be updated whenever changes are made to the software.
+
+### 5.4 Post-Market Cybersecurity Management
+- Company shall establish a process for monitoring and identifying new cybersecurity vulnerabilities.
+- A Vulnerability Disclosure Policy (VDP) shall be maintained to allow external researchers to report security issues.
+- Security patches and updates shall be managed through the standard Change Management process (SOP-01).
+
+### 5.5 Compliance with FDA Section 524B
+Company shall ensure that all "as-built" cybersecurity documentation is prepared for premarket submissions as required by the FD&C Act Section 524B.
